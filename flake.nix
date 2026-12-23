@@ -40,7 +40,7 @@
     };
 
     caveman = {
-      url = "github:JuliusBrussee/caveman/a192894723a8f47e7f504c7b5041967ff1f18e55";
+      url = "github:JuliusBrussee/caveman/95227c7c981aa64e97c2398cb3d704e2612fe4b7";
       flake = false;
     };
 
