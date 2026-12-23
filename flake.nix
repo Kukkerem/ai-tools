@@ -50,7 +50,7 @@
     };
 
     mattpocock-skills = {
-      url = "github:mattpocock/skills/abeeaf95660ba9e8b7c753eb38f441ca707a8823";
+      url = "github:mattpocock/skills/688f28b1fffc493a91d0d92f4a41ec1a8a853194";
       flake = false;
     };
 
